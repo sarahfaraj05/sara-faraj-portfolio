@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sara-faraj-portfolio/static/css/main.2436ce3a.css",
+    "main.js": "/sara-faraj-portfolio/static/js/main.916a84fd.js",
+    "static/js/453.e8180d91.chunk.js": "/sara-faraj-portfolio/static/js/453.e8180d91.chunk.js",
+    "index.html": "/sara-faraj-portfolio/index.html",
+    "main.2436ce3a.css.map": "/sara-faraj-portfolio/static/css/main.2436ce3a.css.map",
+    "main.916a84fd.js.map": "/sara-faraj-portfolio/static/js/main.916a84fd.js.map",
+    "453.e8180d91.chunk.js.map": "/sara-faraj-portfolio/static/js/453.e8180d91.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2436ce3a.css",
+    "static/js/main.916a84fd.js"
+  ]
+}
