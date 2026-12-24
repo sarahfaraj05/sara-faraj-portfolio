@@ -32,7 +32,9 @@ export default function About() {
     <li key={cert.title}>
       <div className="cert">
         <a href={cert.image} target="_blank" rel="noreferrer">
-          <img src={cert.image} alt={cert.title} />
+        <a href={process.env.PUBLIC_URL + cert.image} target="_blank" rel="noreferrer">
+  <img src={process.env.PUBLIC_URL + cert.image} alt={cert.title} />
+</a>
         </a>
         <div>
           <h3>{cert.title}</h3>

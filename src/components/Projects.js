@@ -7,7 +7,7 @@ export default function Projects() {
       <div className="grid">
         {projects.map((project) => (
           <article className="card" key={project.name}>
-            <img src={project.image} alt={project.name} />
+         <img src={process.env.PUBLIC_URL + project.image} alt={project.name} />
             <div className="card-body">
               <h3>{project.name}</h3>
               <p>{project.description}</p>

@@ -9,7 +9,7 @@ export default function Hero() {
         <p>{profile.about}</p>
         <a href="#projects" className="btn">View my projects</a>
       </div>
-      <img src="/images/sara.jpg" alt={profile.name} />
+      <img src={process.env.PUBLIC_URL + "/images/sara.jpg"} alt={profile.name} />
     </header>
   );
 }
